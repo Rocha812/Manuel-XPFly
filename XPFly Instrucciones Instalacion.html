@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cómo instalar XPFly</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0A0E1A; color: #fff; min-height: 100vh; padding: 2rem 1rem; }
+  .container { max-width: 480px; margin: 0 auto; }
+  .logo { text-align: center; margin-bottom: 2rem; }
+  .logo h1 { font-size: 2.5rem; font-weight: 800; color: #00CFFF; letter-spacing: 2px; text-shadow: 0 0 30px rgba(0,207,255,0.5); }
+  .logo p { font-size: 0.9rem; color: #7A8FAD; margin-top: 6px; }
+  .card { background: #111827; border-radius: 16px; padding: 1.5rem; margin-bottom: 1.25rem; border: 1px solid #1E2A3A; }
+  .card-header { display: flex; align-items: center; gap: 12px; margin-bottom: 1.25rem; }
+  .card-icon { width: 42px; height: 42px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 1.3rem; flex-shrink: 0; }
+  .ios .card-icon { background: linear-gradient(135deg, #1C1C1E, #2C2C2E); }
+  .android .card-icon { background: linear-gradient(135deg, #0D3B1E, #1A5C31); }
+  .card-title { font-size: 1.1rem; font-weight: 700; }
+  .card-subtitle { font-size: 0.78rem; color: #7A8FAD; margin-top: 2px; }
+  .steps { list-style: none; }
+  .step { display: flex; gap: 14px; margin-bottom: 1rem; align-items: flex-start; }
+  .step:last-child { margin-bottom: 0; }
+  .step-num { width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.8rem; font-weight: 700; flex-shrink: 0; margin-top: 1px; }
+  .ios .step-num { background: #00CFFF22; color: #00CFFF; border: 1px solid #00CFFF44; }
+  .android .step-num { background: #3DDC8422; color: #3DDC84; border: 1px solid #3DDC8444; }
+  .step-text { font-size: 0.92rem; line-height: 1.5; color: #CBD5E1; }
+  .step-text strong { color: #fff; }
+  .tip { background: #0D1F33; border-left: 3px solid #00CFFF; border-radius: 0 10px 10px 0; padding: 0.75rem 1rem; margin-top: 1.25rem; font-size: 0.82rem; color: #7A8FAD; line-height: 1.5; }
+  .tip span { color: #00CFFF; font-weight: 600; }
+  .url-box { background: #0D1F33; border: 1px solid #1E3A5F; border-radius: 12px; padding: 1rem 1.25rem; text-align: center; margin-bottom: 1.25rem; }
+  .url-box p { font-size: 0.78rem; color: #7A8FAD; margin-bottom: 6px; }
+  .url-box a { font-size: 1rem; font-weight: 700; color: #00CFFF; text-decoration: none; letter-spacing: 0.5px; }
+  .divider { text-align: center; color: #1E2A3A; font-size: 0.75rem; margin: 0.5rem 0 1.25rem; letter-spacing: 2px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="logo">
+    <h1>XPFly</h1>
+    <p>Tu vida como un RPG 🔥</p>
+  </div>
+
+  <div class="url-box">
+    <p>Entra desde tu celular a</p>
+    <a href="https://xpfly.lovable.app">xpfly.lovable.app</a>
+  </div>
+
+  <p class="divider">── ELIGE TU DISPOSITIVO ──</p>
+
+  <!-- iOS -->
+  <div class="card ios">
+    <div class="card-header">
+      <div class="card-icon">🍎</div>
+      <div>
+        <p class="card-title">iPhone</p>
+        <p class="card-subtitle">Safari · iOS 16.4 o superior</p>
+      </div>
+    </div>
+    <ul class="steps">
+      <li class="step">
+        <div class="step-num">1</div>
+        <p class="step-text">Abre <strong>Safari</strong> — debe ser Safari, no Chrome ni otro navegador</p>
+      </li>
+      <li class="step">
+        <div class="step-num">2</div>
+        <p class="step-text">Entra a <strong>xpfly.lovable.app</strong> y espera a que cargue</p>
+      </li>
+      <li class="step">
+        <div class="step-num">3</div>
+        <p class="step-text">Toca el ícono de <strong>compartir</strong> — la cajita con flecha hacia arriba en la barra inferior</p>
+      </li>
+      <li class="step">
+        <div class="step-num">4</div>
+        <p class="step-text">Desliza el menú y toca <strong>"Añadir a pantalla de inicio"</strong></p>
+      </li>
+      <li class="step">
+        <div class="step-num">5</div>
+        <p class="step-text">Toca <strong>"Añadir"</strong> en la esquina superior derecha</p>
+      </li>
+      <li class="step">
+        <div class="step-num">6</div>
+        <p class="step-text">¡Listo! Abre XPFly desde el ícono en tu pantalla de inicio 🔥</p>
+      </li>
+    </ul>
+    <div class="tip"><span>Importante:</span> siempre ábrela desde el ícono en tu pantalla, no desde Safari, para recibir notificaciones de Pyro.</div>
+  </div>
+
+  <!-- Android -->
+  <div class="card android">
+    <div class="card-header">
+      <div class="card-icon">🤖</div>
+      <div>
+        <p class="card-title">Android</p>
+        <p class="card-subtitle">Chrome · cualquier versión reciente</p>
+      </div>
+    </div>
+    <ul class="steps">
+      <li class="step">
+        <div class="step-num">1</div>
+        <p class="step-text">Abre <strong>Chrome</strong> en tu Android</p>
+      </li>
+      <li class="step">
+        <div class="step-num">2</div>
+        <p class="step-text">Entra a <strong>xpfly.lovable.app</strong> y espera a que cargue</p>
+      </li>
+      <li class="step">
+        <div class="step-num">3</div>
+        <p class="step-text">Aparecerá un banner abajo que dice <strong>"Instalar XPFly"</strong> — tócalo</p>
+      </li>
+      <li class="step">
+        <div class="step-num">4</div>
+        <p class="step-text">Si no aparece el banner, toca los <strong>3 puntos</strong> arriba a la derecha y selecciona <strong>"Añadir a pantalla de inicio"</strong></p>
+      </li>
+      <li class="step">
+        <div class="step-num">5</div>
+        <p class="step-text">Confirma tocando <strong>"Instalar"</strong></p>
+      </li>
+      <li class="step">
+        <div class="step-num">6</div>
+        <p class="step-text">¡Listo! Abre XPFly desde tu pantalla de inicio 🔥</p>
+      </li>
+    </ul>
+    <div class="tip"><span>Tip:</span> acepta los permisos de notificación cuando Pyro te los pida — así no te perderás ningún aviso importante.</div>
+  </div>
+
+</div>
+</body>
+</html>
